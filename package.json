@@ -11,9 +11,9 @@
     "coverage": "vitest run --coverage"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.7",
+    "@tsconfig/node22": "^22.0.8",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^8.57.1",
     "eslint-config-athom": "^4.0.2",
